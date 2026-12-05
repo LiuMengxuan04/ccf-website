@@ -98,11 +98,11 @@
       ],
       "year": 2027,
       "source_kind": "official_snapshot",
-      "verified_at": "2026-11-19",
+      "verified_at": "2026-12-05",
       "timezone": "AoE（摘要与全文截止；官网未列具体时刻）",
       "dates": {
-        "abstract": "2026-11-24",
-        "paper": "2026-12-01",
+        "abstract": "2026-12-01",
+        "paper": "2026-12-08",
         "notification": "2027-02-01",
         "camera_ready": "2027-03-16"
       },
